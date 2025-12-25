@@ -17,14 +17,9 @@ This project utilizes a modern web stack to deliver an interactive engineering t
   - Used as the core visualization engine to render the McCabe-Thiele diagram on the HTML5 Canvas.
   - Handles the precise plotting of the Equilibrium Curve, Operating Lines (Rectifying/Stripping), q-line, and the step-by-step stage construction.
 
-- **[Supabase](https://supabase.com/) (PostgreSQL):**
-
-  - Serves as the backend database to store Vapor-Liquid Equilibrium (VLE) system data.
-  - Allows the application to maintain a shared, persistent library of chemical systems that all users can access and contribute to.
-
 - **LocalStorage (Web API):**
 
-  - Implements a lightweight ownership management system.
+  - Implements a lightweight ownership and storage management system.
   - Instead of a full authentication system, the application stores the unique IDs of user-created data in the browser's LocalStorage. This grants the creator "delete permissions" for their own data while keeping the platform open and accessible.
 
 - **Webpack:**
